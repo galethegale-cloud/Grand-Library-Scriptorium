@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "press_crafted": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "scriptorium:gnosis_press"
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "scriptorium:gameplay/field_guide"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "covered=false": {
+      "model": "scriptorium:block/index_inlay"
+    },
+    "covered=true": {
+      "model": "scriptorium:block/covered_inlay"
+    }
+  }
+}

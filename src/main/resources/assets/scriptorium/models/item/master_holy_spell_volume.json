@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "scriptorium:item/master_holy_spell_volume"
+  }
+}

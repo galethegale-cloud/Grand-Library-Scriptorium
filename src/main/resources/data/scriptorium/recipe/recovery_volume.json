@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:storage_volume"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:chest"
+    },
+    {
+      "item": "scriptorium:gnosis"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:recovery_volume"
+  }
+}

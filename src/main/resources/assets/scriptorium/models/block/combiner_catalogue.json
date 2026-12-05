@@ -1,0 +1,2503 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "wood": "minecraft:block/stripped_dark_oak_log",
+    "trim": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "page": "scriptorium:block/vellum",
+    "iron": "minecraft:block/polished_deepslate",
+    "green": "minecraft:block/oxidized_copper",
+    "violet": "minecraft:block/purple_terracotta",
+    "wine": "minecraft:block/red_terracotta",
+    "blue": "minecraft:block/cyan_terracotta",
+    "signal": "minecraft:block/redstone_block",
+    "panel": "scriptorium:block/press_top"
+  },
+  "elements": [
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        1.5,
+        13
+      ],
+      "to": [
+        16,
+        7.4,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        8.5,
+        13
+      ],
+      "to": [
+        16,
+        14.7,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        14.7,
+        14
+      ],
+      "to": [
+        16,
+        16.0,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        7.4,
+        14
+      ],
+      "to": [
+        16,
+        8.5,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        1.5,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        1.5,
+        13
+      ],
+      "to": [
+        16,
+        7.4,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        8.5,
+        13
+      ],
+      "to": [
+        16,
+        14.7,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        14.7,
+        14
+      ],
+      "to": [
+        16,
+        16.0,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        7.4,
+        14
+      ],
+      "to": [
+        16,
+        8.5,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        0,
+        14
+      ],
+      "to": [
+        16,
+        1.5,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        1,
+        1.5,
+        13
+      ],
+      "to": [
+        5.65,
+        7.4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        6.03,
+        1.5,
+        13
+      ],
+      "to": [
+        10,
+        7.4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        10.38,
+        1.5,
+        13
+      ],
+      "to": [
+        15,
+        7.4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        1,
+        8.5,
+        13
+      ],
+      "to": [
+        5.65,
+        14.7,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        6.03,
+        8.5,
+        13
+      ],
+      "to": [
+        10,
+        14.7,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        10.38,
+        8.5,
+        13
+      ],
+      "to": [
+        15,
+        14.7,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "oak back",
+      "from": [
+        0,
+        0,
+        13
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "south": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "left stile",
+      "from": [
+        0,
+        1.5,
+        0.4
+      ],
+      "to": [
+        1,
+        7.4,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "left stile",
+      "from": [
+        0,
+        8.5,
+        0.4
+      ],
+      "to": [
+        1,
+        14.7,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "left stile",
+      "from": [
+        0,
+        1.5,
+        0.4
+      ],
+      "to": [
+        1,
+        7.4,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "left stile",
+      "from": [
+        0,
+        8.5,
+        0.4
+      ],
+      "to": [
+        1,
+        14.7,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "left stile",
+      "from": [
+        0,
+        1.5,
+        0.4
+      ],
+      "to": [
+        1,
+        7.4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "left stile",
+      "from": [
+        0,
+        8.5,
+        0.4
+      ],
+      "to": [
+        1,
+        14.7,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "right stile",
+      "from": [
+        15,
+        1.5,
+        0.4
+      ],
+      "to": [
+        16,
+        7.4,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "right stile",
+      "from": [
+        15,
+        8.5,
+        0.4
+      ],
+      "to": [
+        16,
+        14.7,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "right stile",
+      "from": [
+        15,
+        1.5,
+        0.4
+      ],
+      "to": [
+        16,
+        7.4,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "right stile",
+      "from": [
+        15,
+        8.5,
+        0.4
+      ],
+      "to": [
+        16,
+        14.7,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "right stile",
+      "from": [
+        15,
+        1.5,
+        0.4
+      ],
+      "to": [
+        16,
+        7.4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "right stile",
+      "from": [
+        15,
+        8.5,
+        0.4
+      ],
+      "to": [
+        16,
+        14.7,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        1,
+        0,
+        0.05
+      ],
+      "to": [
+        5.65,
+        1.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        6.03,
+        0,
+        0.05
+      ],
+      "to": [
+        10,
+        1.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10.38,
+        0,
+        0.05
+      ],
+      "to": [
+        15,
+        1.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10,
+        0,
+        0.05
+      ],
+      "to": [
+        10.38,
+        1.5,
+        1.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        5.65,
+        0,
+        0.05
+      ],
+      "to": [
+        6.03,
+        1.5,
+        1.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        15,
+        0,
+        0.05
+      ],
+      "to": [
+        16,
+        1.5,
+        0.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        0,
+        0.05
+      ],
+      "to": [
+        1,
+        1.5,
+        0.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        0,
+        0.05
+      ],
+      "to": [
+        16,
+        1.5,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        0,
+        0.05
+      ],
+      "to": [
+        16,
+        1.5,
+        14
+      ],
+      "faces": {
+        "east": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        0,
+        0.05
+      ],
+      "to": [
+        16,
+        1.5,
+        14
+      ],
+      "faces": {
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        0,
+        0.05
+      ],
+      "to": [
+        0.1,
+        1.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        1.1,
+        0,
+        0.05
+      ],
+      "to": [
+        14.9,
+        1.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        15.9,
+        0,
+        0.05
+      ],
+      "to": [
+        16,
+        1.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        14.9,
+        0,
+        0.05
+      ],
+      "to": [
+        15.9,
+        0.22,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        14.9,
+        0.94,
+        0.05
+      ],
+      "to": [
+        15.9,
+        1.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0.1,
+        0,
+        0.05
+      ],
+      "to": [
+        1.1,
+        0.22,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0.1,
+        0.94,
+        0.05
+      ],
+      "to": [
+        1.1,
+        1.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        1,
+        7.4,
+        0.05
+      ],
+      "to": [
+        5.65,
+        8.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        6.03,
+        7.4,
+        0.05
+      ],
+      "to": [
+        10,
+        8.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10.38,
+        7.4,
+        0.05
+      ],
+      "to": [
+        15,
+        8.5,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10,
+        7.4,
+        0.05
+      ],
+      "to": [
+        10.38,
+        8.5,
+        1.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        5.65,
+        7.4,
+        0.05
+      ],
+      "to": [
+        6.03,
+        8.5,
+        1.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        15,
+        7.4,
+        0.05
+      ],
+      "to": [
+        16,
+        8.5,
+        0.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        7.4,
+        0.05
+      ],
+      "to": [
+        1,
+        8.5,
+        0.4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        1,
+        7.4,
+        0.05
+      ],
+      "to": [
+        5.65,
+        8.5,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        6.03,
+        7.4,
+        0.05
+      ],
+      "to": [
+        10,
+        8.5,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10.38,
+        7.4,
+        0.05
+      ],
+      "to": [
+        15,
+        8.5,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10,
+        7.4,
+        0.05
+      ],
+      "to": [
+        10.38,
+        8.5,
+        1.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        5.65,
+        7.4,
+        0.05
+      ],
+      "to": [
+        6.03,
+        8.5,
+        1.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        15,
+        7.4,
+        0.05
+      ],
+      "to": [
+        16,
+        8.5,
+        0.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        7.4,
+        0.05
+      ],
+      "to": [
+        1,
+        8.5,
+        0.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        7.4,
+        0.05
+      ],
+      "to": [
+        16,
+        8.5,
+        14
+      ],
+      "faces": {
+        "east": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        7.4,
+        0.05
+      ],
+      "to": [
+        16,
+        8.5,
+        14
+      ],
+      "faces": {
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        7.4,
+        0.05
+      ],
+      "to": [
+        6,
+        8.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10,
+        7.4,
+        0.05
+      ],
+      "to": [
+        16,
+        8.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        6,
+        7.4,
+        0.05
+      ],
+      "to": [
+        10,
+        7.48,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        6,
+        8.36,
+        0.05
+      ],
+      "to": [
+        10,
+        8.5,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        14.7,
+        0.05
+      ],
+      "to": [
+        16,
+        16.0,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        1,
+        14.7,
+        0.05
+      ],
+      "to": [
+        5.65,
+        16.0,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        6.03,
+        14.7,
+        0.05
+      ],
+      "to": [
+        10,
+        16.0,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10.38,
+        14.7,
+        0.05
+      ],
+      "to": [
+        15,
+        16.0,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        10,
+        14.7,
+        0.05
+      ],
+      "to": [
+        10.38,
+        16.0,
+        1.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        5.65,
+        14.7,
+        0.05
+      ],
+      "to": [
+        6.03,
+        16.0,
+        1.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        15,
+        14.7,
+        0.05
+      ],
+      "to": [
+        16,
+        16.0,
+        0.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        14.7,
+        0.05
+      ],
+      "to": [
+        1,
+        16.0,
+        0.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        14.7,
+        0.05
+      ],
+      "to": [
+        16,
+        16.0,
+        14
+      ],
+      "faces": {
+        "east": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        14.7,
+        0.05
+      ],
+      "to": [
+        16,
+        16.0,
+        14
+      ],
+      "faces": {
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0,
+        14.7,
+        0.05
+      ],
+      "to": [
+        0.1,
+        16.0,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        1.1,
+        14.7,
+        0.05
+      ],
+      "to": [
+        14.9,
+        16.0,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        15.9,
+        14.7,
+        0.05
+      ],
+      "to": [
+        16,
+        16.0,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        14.9,
+        14.7,
+        0.05
+      ],
+      "to": [
+        15.9,
+        15.02,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        14.9,
+        15.74,
+        0.05
+      ],
+      "to": [
+        15.9,
+        16.0,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0.1,
+        14.7,
+        0.05
+      ],
+      "to": [
+        1.1,
+        15.02,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "spruce shelf",
+      "from": [
+        0.1,
+        15.74,
+        0.05
+      ],
+      "to": [
+        1.1,
+        16.0,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        5.65,
+        1.5,
+        1.4
+      ],
+      "to": [
+        6.03,
+        7.4,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        5.65,
+        8.5,
+        1.4
+      ],
+      "to": [
+        6.03,
+        14.7,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        5.65,
+        1.5,
+        1.4
+      ],
+      "to": [
+        6.03,
+        7.4,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        5.65,
+        8.5,
+        1.4
+      ],
+      "to": [
+        6.03,
+        14.7,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        5.65,
+        1.5,
+        1.4
+      ],
+      "to": [
+        6.03,
+        7.4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        5.65,
+        8.5,
+        1.4
+      ],
+      "to": [
+        6.03,
+        14.7,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        10,
+        1.5,
+        1.4
+      ],
+      "to": [
+        10.38,
+        7.4,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        10,
+        8.5,
+        1.4
+      ],
+      "to": [
+        10.38,
+        14.7,
+        13
+      ],
+      "faces": {
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        10,
+        1.5,
+        1.4
+      ],
+      "to": [
+        10.38,
+        7.4,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        10,
+        8.5,
+        1.4
+      ],
+      "to": [
+        10.38,
+        14.7,
+        13
+      ],
+      "faces": {
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        10,
+        1.5,
+        1.4
+      ],
+      "to": [
+        10.38,
+        7.4,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "folio divider",
+      "from": [
+        10,
+        8.5,
+        1.4
+      ],
+      "to": [
+        10.38,
+        14.7,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        0.94,
+        0.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        0.1,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        1.1,
+        15.74,
+        0.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        15,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        15,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        0.94,
+        0.05
+      ],
+      "faces": {
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        0.22,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        0.94,
+        0.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        15,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        15,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        15.74,
+        0.05
+      ],
+      "faces": {
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass corner",
+      "from": [
+        14.9,
+        15.02,
+        -0.05
+      ],
+      "to": [
+        15.9,
+        15.74,
+        0.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        10,
+        8.36,
+        0.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        10,
+        8.36,
+        0.05
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        10,
+        8.36,
+        0.05
+      ],
+      "faces": {
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        10,
+        8.36,
+        0.05
+      ],
+      "faces": {
+        "west": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        6.4,
+        8.36,
+        0.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        9.6,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        10,
+        8.36,
+        0.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6.4,
+        7.48,
+        -0.09
+      ],
+      "to": [
+        9.6,
+        7.69,
+        0.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label holder",
+      "from": [
+        6.4,
+        8.16,
+        -0.09
+      ],
+      "to": [
+        9.6,
+        8.36,
+        0.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        6.4,
+        7.69,
+        -0.12
+      ],
+      "to": [
+        9.6,
+        8.16,
+        -0.09
+      ],
+      "faces": {
+        "up": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        6.4,
+        7.69,
+        -0.12
+      ],
+      "to": [
+        9.6,
+        8.16,
+        -0.09
+      ],
+      "faces": {
+        "down": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        6.4,
+        7.69,
+        -0.12
+      ],
+      "to": [
+        9.6,
+        8.16,
+        -0.09
+      ],
+      "faces": {
+        "east": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        6.4,
+        7.69,
+        -0.12
+      ],
+      "to": [
+        9.6,
+        8.16,
+        -0.09
+      ],
+      "faces": {
+        "west": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        6.4,
+        7.69,
+        -0.12
+      ],
+      "to": [
+        9.6,
+        8.16,
+        -0.08
+      ],
+      "faces": {
+        "north": {
+          "texture": "#page"
+        }
+      }
+    }
+  ]
+}

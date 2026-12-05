@@ -1,0 +1,846 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/stripped_dark_oak_log",
+    "wood": "minecraft:block/stripped_dark_oak_log",
+    "trim": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "leaves": "scriptorium:block/page_edges",
+    "paper": "scriptorium:block/vellum",
+    "green": "minecraft:block/oxidized_copper",
+    "wine": "minecraft:block/red_terracotta",
+    "plum": "minecraft:block/purple_terracotta",
+    "ink": "minecraft:block/blue_terracotta",
+    "metal": "minecraft:block/iron_block",
+    "dark": "minecraft:block/polished_deepslate",
+    "glow": "minecraft:block/amethyst_block",
+    "bright": "minecraft:block/sea_lantern"
+  },
+  "elements": [
+    {
+      "name": "carved plinth",
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        1.7,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "base band",
+      "from": [
+        2,
+        1.7,
+        2
+      ],
+      "to": [
+        14,
+        2.4,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "pedestal",
+      "from": [
+        4.8,
+        2.4,
+        4.8
+      ],
+      "to": [
+        11.2,
+        9.8,
+        11.2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "pedestal ribbon",
+      "from": [
+        5.6,
+        2.4,
+        4.48
+      ],
+      "to": [
+        10.4,
+        9.8,
+        4.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "desk",
+      "from": [
+        0.6,
+        9.8,
+        1
+      ],
+      "to": [
+        15.4,
+        11.25,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "front plate",
+      "from": [
+        2.5,
+        9.76,
+        0.82
+      ],
+      "to": [
+        13.5,
+        11.16,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "folio cover",
+      "from": [
+        1.4,
+        11.25,
+        2.05
+      ],
+      "to": [
+        10.1,
+        11.58,
+        12.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "leaves",
+      "from": [
+        1.65,
+        11.58,
+        2.4
+      ],
+      "to": [
+        5.609999999999999,
+        12.08,
+        12.55
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "down": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "page",
+      "from": [
+        1.6199999999999999,
+        12.08,
+        2.4
+      ],
+      "to": [
+        5.65,
+        12.18,
+        12.55
+      ],
+      "faces": {
+        "north": {
+          "texture": "#paper"
+        },
+        "east": {
+          "texture": "#paper"
+        },
+        "south": {
+          "texture": "#paper"
+        },
+        "west": {
+          "texture": "#paper"
+        },
+        "up": {
+          "texture": "#paper"
+        },
+        "down": {
+          "texture": "#paper"
+        }
+      }
+    },
+    {
+      "name": "leaves",
+      "from": [
+        5.84,
+        11.58,
+        2.4
+      ],
+      "to": [
+        9.8,
+        12.08,
+        12.55
+      ],
+      "faces": {
+        "north": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "down": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "page",
+      "from": [
+        5.81,
+        12.08,
+        2.4
+      ],
+      "to": [
+        9.84,
+        12.18,
+        12.55
+      ],
+      "faces": {
+        "north": {
+          "texture": "#paper"
+        },
+        "east": {
+          "texture": "#paper"
+        },
+        "south": {
+          "texture": "#paper"
+        },
+        "west": {
+          "texture": "#paper"
+        },
+        "up": {
+          "texture": "#paper"
+        },
+        "down": {
+          "texture": "#paper"
+        }
+      }
+    },
+    {
+      "name": "binding cord",
+      "from": [
+        5.63,
+        11.58,
+        2.2
+      ],
+      "to": [
+        5.87,
+        12.25,
+        12.85
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        2.1,
+        12.18,
+        4.1
+      ],
+      "to": [
+        4.1,
+        12.205,
+        4.37
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        2.1,
+        12.18,
+        5.84
+      ],
+      "to": [
+        4.65,
+        12.205,
+        6.11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        2.1,
+        12.18,
+        7.58
+      ],
+      "to": [
+        3.85,
+        12.205,
+        7.85
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        2.1,
+        12.18,
+        9.32
+      ],
+      "to": [
+        4.54,
+        12.205,
+        9.59
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        6.4,
+        12.18,
+        4.1
+      ],
+      "to": [
+        8.98,
+        12.205,
+        4.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        6.4,
+        12.18,
+        5.84
+      ],
+      "to": [
+        7.800000000000001,
+        12.205,
+        6.140000000000001
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "script",
+      "from": [
+        6.4,
+        12.18,
+        7.58
+      ],
+      "to": [
+        8.850000000000001,
+        12.205,
+        7.880000000000001
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "ribbon",
+      "from": [
+        7.1,
+        11.26,
+        1.23
+      ],
+      "to": [
+        8.03,
+        11.42,
+        2.08
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "pediment",
+      "from": [
+        10.45,
+        11.25,
+        5.3
+      ],
+      "to": [
+        14.8,
+        11.83,
+        11.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "stone base",
+      "from": [
+        11.1,
+        11.83,
+        6.55
+      ],
+      "to": [
+        14.15,
+        13.2,
+        9.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      }
+    },
+    {
+      "name": "pick handle",
+      "from": [
+        12.12,
+        13.2,
+        7.75
+      ],
+      "to": [
+        12.85,
+        15.08,
+        8.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "mining pick head",
+      "from": [
+        10.65,
+        15.08,
+        7.55
+      ],
+      "to": [
+        14.15,
+        15.72,
+        8.58
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal"
+        },
+        "east": {
+          "texture": "#metal"
+        },
+        "south": {
+          "texture": "#metal"
+        },
+        "west": {
+          "texture": "#metal"
+        },
+        "up": {
+          "texture": "#metal"
+        },
+        "down": {
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "mining pick tip",
+      "from": [
+        13.62,
+        14.45,
+        7.55
+      ],
+      "to": [
+        14.45,
+        15.08,
+        8.58
+      ],
+      "faces": {
+        "north": {
+          "texture": "#metal"
+        },
+        "east": {
+          "texture": "#metal"
+        },
+        "south": {
+          "texture": "#metal"
+        },
+        "west": {
+          "texture": "#metal"
+        },
+        "up": {
+          "texture": "#metal"
+        },
+        "down": {
+          "texture": "#metal"
+        }
+      }
+    }
+  ]
+}

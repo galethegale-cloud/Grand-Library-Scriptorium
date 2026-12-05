@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MPM",
+    "EBE",
+    "PGP"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "G": {
+      "item": "scriptorium:gnosis"
+    }
+  },
+  "result": {
+    "id": "scriptorium:lesser_spatial_atlas"
+  }
+}

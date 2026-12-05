@@ -1,0 +1,303 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "wood": "minecraft:block/stripped_dark_oak_log",
+    "oak": "minecraft:block/oak_planks",
+    "trim": "minecraft:block/stripped_spruce_log",
+    "brass": "scriptorium:block/dull_brass",
+    "metal": "minecraft:block/polished_deepslate",
+    "light": "minecraft:block/smooth_stone",
+    "paper": "scriptorium:block/vellum",
+    "green": "minecraft:block/green_terracotta",
+    "red": "minecraft:block/red_terracotta",
+    "blue": "minecraft:block/cyan_terracotta",
+    "particle": "minecraft:block/oak_planks",
+    "chart_west": "scriptorium:block/chart_west",
+    "chart_east": "scriptorium:block/chart_east",
+    "vellum": "scriptorium:block/vellum",
+    "gnosis_sheet": "scriptorium:block/gnosis_sheet",
+    "dull_brass": "scriptorium:block/dull_brass"
+  },
+  "elements": [
+    {
+      "name": "left trestle",
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        3,
+        9,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "right trestle",
+      "from": [
+        13,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        9,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "cross brace",
+      "from": [
+        3,
+        2,
+        10
+      ],
+      "to": [
+        13,
+        4,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "tabletop",
+      "from": [
+        0,
+        9,
+        0
+      ],
+      "to": [
+        16,
+        11,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#oak"
+        },
+        "down": {
+          "texture": "#oak"
+        },
+        "north": {
+          "texture": "#oak"
+        },
+        "south": {
+          "texture": "#oak"
+        },
+        "east": {
+          "texture": "#oak"
+        },
+        "west": {
+          "texture": "#oak"
+        }
+      }
+    },
+    {
+      "name": "blotter",
+      "from": [
+        1,
+        11,
+        2
+      ],
+      "to": [
+        11,
+        11.25,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "leaf",
+      "from": [
+        2,
+        11.26,
+        3
+      ],
+      "to": [
+        10,
+        11.45,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#chart_west",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#paper"
+        },
+        "north": {
+          "texture": "#paper"
+        },
+        "south": {
+          "texture": "#paper"
+        },
+        "east": {
+          "texture": "#paper"
+        },
+        "west": {
+          "texture": "#paper"
+        }
+      }
+    },
+    {
+      "name": "inkwell",
+      "from": [
+        12,
+        11,
+        10
+      ],
+      "to": [
+        15,
+        13,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#metal"
+        },
+        "down": {
+          "texture": "#metal"
+        },
+        "north": {
+          "texture": "#metal"
+        },
+        "south": {
+          "texture": "#metal"
+        },
+        "east": {
+          "texture": "#metal"
+        },
+        "west": {
+          "texture": "#metal"
+        }
+      }
+    },
+    {
+      "name": "pen",
+      "from": [
+        13,
+        12,
+        11
+      ],
+      "to": [
+        14,
+        16,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#paper"
+        },
+        "down": {
+          "texture": "#paper"
+        },
+        "north": {
+          "texture": "#paper"
+        },
+        "south": {
+          "texture": "#paper"
+        },
+        "east": {
+          "texture": "#paper"
+        },
+        "west": {
+          "texture": "#paper"
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          13,
+          12,
+          11
+        ],
+        "rescale": false
+      }
+    }
+  ]
+}

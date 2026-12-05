@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:compass"
+    },
+    {
+      "item": "minecraft:spyglass"
+    },
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "scriptorium:gnosis"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:volume_locator"
+  }
+}

@@ -1,0 +1,580 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "wood": "minecraft:block/stripped_dark_oak_log",
+    "trim": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "page": "scriptorium:block/vellum",
+    "iron": "minecraft:block/polished_deepslate",
+    "green": "minecraft:block/oxidized_copper",
+    "violet": "minecraft:block/purple_terracotta",
+    "wine": "minecraft:block/red_terracotta",
+    "blue": "minecraft:block/cyan_terracotta",
+    "signal": "minecraft:block/redstone_block",
+    "panel": "scriptorium:block/press_top"
+  },
+  "elements": [
+    {
+      "name": "dark oak footing",
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        2,
+        15
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "stone plinth",
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        14,
+        3.5,
+        14
+      ],
+      "faces": {
+        "up": {
+          "texture": "#iron"
+        },
+        "down": {
+          "texture": "#iron"
+        },
+        "east": {
+          "texture": "#iron"
+        },
+        "west": {
+          "texture": "#iron"
+        },
+        "north": {
+          "texture": "#iron"
+        },
+        "south": {
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "name": "column",
+      "from": [
+        5.5,
+        3.5,
+        5.5
+      ],
+      "to": [
+        10.5,
+        8.3,
+        10.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "column collar",
+      "from": [
+        5,
+        5.1,
+        5
+      ],
+      "to": [
+        11,
+        6.1,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "basin underside",
+      "from": [
+        1.3,
+        8,
+        1.3
+      ],
+      "to": [
+        14.7,
+        9.3,
+        14.7
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "verdigris bowl floor",
+      "from": [
+        1,
+        9.2,
+        1
+      ],
+      "to": [
+        15,
+        9.85,
+        15
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "front rim",
+      "from": [
+        0.5,
+        9.2,
+        0.5
+      ],
+      "to": [
+        15.5,
+        12.6,
+        2.2
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "front brass lip",
+      "from": [
+        0.5,
+        12.32,
+        0.5
+      ],
+      "to": [
+        15.5,
+        12.82,
+        2.2
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "back rim",
+      "from": [
+        0.5,
+        9.2,
+        13.8
+      ],
+      "to": [
+        15.5,
+        12.6,
+        15.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "back brass lip",
+      "from": [
+        0.5,
+        12.32,
+        13.8
+      ],
+      "to": [
+        15.5,
+        12.82,
+        15.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "left rim",
+      "from": [
+        0.5,
+        9.2,
+        2.2
+      ],
+      "to": [
+        2.2,
+        12.6,
+        13.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "left brass lip",
+      "from": [
+        0.5,
+        12.32,
+        2.2
+      ],
+      "to": [
+        2.2,
+        12.82,
+        13.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "right rim",
+      "from": [
+        13.8,
+        9.2,
+        2.2
+      ],
+      "to": [
+        15.5,
+        12.6,
+        13.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "right brass lip",
+      "from": [
+        13.8,
+        12.32,
+        2.2
+      ],
+      "to": [
+        15.5,
+        12.82,
+        13.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "offering plaque",
+      "from": [
+        5.25,
+        9.8,
+        0.22
+      ],
+      "to": [
+        10.75,
+        12.16,
+        0.56
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum slip",
+      "from": [
+        5.75,
+        10.12,
+        0.12
+      ],
+      "to": [
+        10.25,
+        11.8,
+        0.27
+      ],
+      "faces": {
+        "up": {
+          "texture": "#page"
+        },
+        "down": {
+          "texture": "#page"
+        },
+        "east": {
+          "texture": "#page"
+        },
+        "west": {
+          "texture": "#page"
+        },
+        "north": {
+          "texture": "#page"
+        },
+        "south": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "ink seal",
+      "from": [
+        8.65,
+        10.23,
+        0.05
+      ],
+      "to": [
+        9.7,
+        11.33,
+        0.15
+      ],
+      "faces": {
+        "up": {
+          "texture": "#violet"
+        },
+        "down": {
+          "texture": "#violet"
+        },
+        "east": {
+          "texture": "#violet"
+        },
+        "west": {
+          "texture": "#violet"
+        },
+        "north": {
+          "texture": "#violet"
+        },
+        "south": {
+          "texture": "#violet"
+        }
+      }
+    }
+  ]
+}

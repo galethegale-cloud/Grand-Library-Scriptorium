@@ -1,0 +1,54 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "scriptorium:block/gnosis_conduit"
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "scriptorium:item/gnosis_conduit",
+        "particle": "#icon"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8.01
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            },
+            "north": {
+              "uv": [
+                16,
+                0,
+                0,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "textures": {
+    "particle": "scriptorium:item/gnosis_conduit"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:ominous_bottle"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "scriptorium:gnosis"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:ominous_binding",
+    "count": 1
+  }
+}

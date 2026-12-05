@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:arcane_plinth"
+    },
+    {
+      "item": "scriptorium:ominous_binding"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:ominous_plinth",
+    "count": 1
+  }
+}

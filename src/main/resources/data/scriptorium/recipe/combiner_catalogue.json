@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:gnosis"
+    },
+    {
+      "item": "minecraft:chiseled_bookshelf"
+    },
+    {
+      "item": "minecraft:crafting_table"
+    },
+    {
+      "item": "minecraft:spider_eye"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:combiner_catalogue",
+    "count": 1
+  }
+}

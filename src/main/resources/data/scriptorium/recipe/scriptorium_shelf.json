@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:chiseled_bookshelf"
+    },
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "scriptorium:gnosis"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:scriptorium_shelf",
+    "count": 1
+  }
+}

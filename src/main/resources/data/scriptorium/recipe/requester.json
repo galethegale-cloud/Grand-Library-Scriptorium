@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:gnosis"
+    },
+    {
+      "item": "minecraft:chiseled_bookshelf"
+    },
+    {
+      "item": "minecraft:comparator"
+    },
+    {
+      "item": "minecraft:redstone_torch"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:requester",
+    "count": 1
+  }
+}

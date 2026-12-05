@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "scriptorium:lost_library_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 38,
+    "separation": 16,
+    "salt": 16728319
+  }
+}

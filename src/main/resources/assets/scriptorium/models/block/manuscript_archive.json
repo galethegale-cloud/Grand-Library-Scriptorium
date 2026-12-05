@@ -1,0 +1,879 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "dark": "minecraft:block/stripped_dark_oak_log",
+    "wood": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "copper": "minecraft:block/exposed_copper",
+    "ink": "minecraft:block/blue_terracotta",
+    "velvet": "minecraft:block/purple_terracotta",
+    "sheet": "scriptorium:block/vellum",
+    "pages": "scriptorium:block/page_edges",
+    "teal": "minecraft:block/oxidized_copper",
+    "wine": "minecraft:block/red_terracotta",
+    "gem": "minecraft:block/amethyst_block",
+    "stone": "minecraft:block/polished_deepslate",
+    "writing": "scriptorium:block/open_pages"
+  },
+  "elements": [
+    {
+      "name": "plinth",
+      "from": [
+        0.5,
+        0,
+        0.5
+      ],
+      "to": [
+        15.5,
+        1.45,
+        15.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "back",
+      "from": [
+        1,
+        1.45,
+        13.2
+      ],
+      "to": [
+        15,
+        15,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      }
+    },
+    {
+      "name": "pilaster",
+      "from": [
+        1,
+        1.45,
+        1
+      ],
+      "to": [
+        2,
+        15.4,
+        14.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      }
+    },
+    {
+      "name": "pilaster",
+      "from": [
+        14,
+        1.45,
+        1
+      ],
+      "to": [
+        15,
+        15.4,
+        14.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      }
+    },
+    {
+      "name": "shelf",
+      "from": [
+        2,
+        1.45,
+        1.5
+      ],
+      "to": [
+        14,
+        2.05,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "document drawer",
+      "from": [
+        2.3,
+        2.1,
+        1.8
+      ],
+      "to": [
+        7.75,
+        5.53,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "card holder",
+      "from": [
+        3.5,
+        2.95,
+        1.55
+      ],
+      "to": [
+        6.6,
+        4.4,
+        1.81
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        3.8,
+        3.25,
+        1.49
+      ],
+      "to": [
+        6.3,
+        4.15,
+        1.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sheet"
+        },
+        "east": {
+          "texture": "#sheet"
+        },
+        "south": {
+          "texture": "#sheet"
+        },
+        "west": {
+          "texture": "#sheet"
+        },
+        "up": {
+          "texture": "#sheet"
+        },
+        "down": {
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "name": "document drawer",
+      "from": [
+        8.3,
+        2.1,
+        1.8
+      ],
+      "to": [
+        13.75,
+        5.53,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "card holder",
+      "from": [
+        9.5,
+        2.95,
+        1.55
+      ],
+      "to": [
+        12.600000000000001,
+        4.4,
+        1.81
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        9.8,
+        3.25,
+        1.49
+      ],
+      "to": [
+        12.3,
+        4.15,
+        1.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sheet"
+        },
+        "east": {
+          "texture": "#sheet"
+        },
+        "south": {
+          "texture": "#sheet"
+        },
+        "west": {
+          "texture": "#sheet"
+        },
+        "up": {
+          "texture": "#sheet"
+        },
+        "down": {
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "name": "shelf",
+      "from": [
+        2,
+        5.783333333333333,
+        1.5
+      ],
+      "to": [
+        14,
+        6.383333333333333,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "document drawer",
+      "from": [
+        2.3,
+        6.433333333333334,
+        1.8
+      ],
+      "to": [
+        7.75,
+        9.863333333333333,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "card holder",
+      "from": [
+        3.5,
+        7.283333333333333,
+        1.55
+      ],
+      "to": [
+        6.6,
+        8.733333333333334,
+        1.81
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        3.8,
+        7.583333333333333,
+        1.49
+      ],
+      "to": [
+        6.3,
+        8.483333333333334,
+        1.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sheet"
+        },
+        "east": {
+          "texture": "#sheet"
+        },
+        "south": {
+          "texture": "#sheet"
+        },
+        "west": {
+          "texture": "#sheet"
+        },
+        "up": {
+          "texture": "#sheet"
+        },
+        "down": {
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "name": "document drawer",
+      "from": [
+        8.3,
+        6.433333333333334,
+        1.8
+      ],
+      "to": [
+        13.75,
+        9.863333333333333,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "card holder",
+      "from": [
+        9.5,
+        7.283333333333333,
+        1.55
+      ],
+      "to": [
+        12.600000000000001,
+        8.733333333333334,
+        1.81
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        9.8,
+        7.583333333333333,
+        1.49
+      ],
+      "to": [
+        12.3,
+        8.483333333333334,
+        1.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sheet"
+        },
+        "east": {
+          "texture": "#sheet"
+        },
+        "south": {
+          "texture": "#sheet"
+        },
+        "west": {
+          "texture": "#sheet"
+        },
+        "up": {
+          "texture": "#sheet"
+        },
+        "down": {
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "name": "shelf",
+      "from": [
+        2,
+        10.116666666666665,
+        1.5
+      ],
+      "to": [
+        14,
+        10.716666666666665,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "document drawer",
+      "from": [
+        2.3,
+        10.766666666666666,
+        1.8
+      ],
+      "to": [
+        7.75,
+        14.196666666666665,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "card holder",
+      "from": [
+        3.5,
+        11.616666666666665,
+        1.55
+      ],
+      "to": [
+        6.6,
+        13.066666666666666,
+        1.81
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        3.8,
+        11.916666666666666,
+        1.49
+      ],
+      "to": [
+        6.3,
+        12.816666666666666,
+        1.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sheet"
+        },
+        "east": {
+          "texture": "#sheet"
+        },
+        "south": {
+          "texture": "#sheet"
+        },
+        "west": {
+          "texture": "#sheet"
+        },
+        "up": {
+          "texture": "#sheet"
+        },
+        "down": {
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "name": "document drawer",
+      "from": [
+        8.3,
+        10.766666666666666,
+        1.8
+      ],
+      "to": [
+        13.75,
+        14.196666666666665,
+        13.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "card holder",
+      "from": [
+        9.5,
+        11.616666666666665,
+        1.55
+      ],
+      "to": [
+        12.600000000000001,
+        13.066666666666666,
+        1.81
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "vellum label",
+      "from": [
+        9.8,
+        11.916666666666666,
+        1.49
+      ],
+      "to": [
+        12.3,
+        12.816666666666666,
+        1.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#sheet"
+        },
+        "east": {
+          "texture": "#sheet"
+        },
+        "south": {
+          "texture": "#sheet"
+        },
+        "west": {
+          "texture": "#sheet"
+        },
+        "up": {
+          "texture": "#sheet"
+        },
+        "down": {
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "name": "cornice",
+      "from": [
+        0.5,
+        15,
+        0.5
+      ],
+      "to": [
+        15.5,
+        16,
+        15.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      }
+    }
+  ]
+}

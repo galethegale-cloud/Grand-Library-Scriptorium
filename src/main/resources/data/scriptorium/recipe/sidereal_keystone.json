@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:sidereal_alloy"
+    },
+    {
+      "item": "scriptorium:sidereal_alloy"
+    },
+    {
+      "item": "minecraft:polished_deepslate"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:sidereal_keystone",
+    "count": 2
+  }
+}

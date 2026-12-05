@@ -1,0 +1,142 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/enchanting_table_side",
+    "bottom": "minecraft:block/enchanting_table_bottom",
+    "side": "minecraft:block/enchanting_table_side",
+    "top": "minecraft:block/enchanting_table_top",
+    "cover": "minecraft:block/chiseled_bookshelf_top",
+    "pages": "minecraft:block/birch_planks",
+    "gold": "minecraft:block/gold_block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#top"
+        },
+        "down": {
+          "texture": "#bottom"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "north": {
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        12,
+        4
+      ],
+      "to": [
+        8,
+        13,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#pages"
+        },
+        "down": {
+          "texture": "#cover"
+        },
+        "west": {
+          "texture": "#cover"
+        },
+        "east": {
+          "texture": "#cover"
+        },
+        "south": {
+          "texture": "#cover"
+        },
+        "north": {
+          "texture": "#cover"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        12,
+        4
+      ],
+      "to": [
+        14,
+        13,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#pages"
+        },
+        "down": {
+          "texture": "#cover"
+        },
+        "west": {
+          "texture": "#cover"
+        },
+        "east": {
+          "texture": "#cover"
+        },
+        "south": {
+          "texture": "#cover"
+        },
+        "north": {
+          "texture": "#cover"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        12.6,
+        3.8
+      ],
+      "to": [
+        8.5,
+        13.3,
+        12.2
+      ],
+      "faces": {
+        "up": {
+          "texture": "#gold"
+        },
+        "down": {
+          "texture": "#gold"
+        },
+        "west": {
+          "texture": "#gold"
+        },
+        "east": {
+          "texture": "#gold"
+        },
+        "south": {
+          "texture": "#gold"
+        },
+        "north": {
+          "texture": "#gold"
+        }
+      }
+    }
+  ]
+}

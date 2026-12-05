@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "scriptorium:archive_shelf",
+    "scriptorium:catalogue_lectern",
+    "scriptorium:index_inlay",
+    "scriptorium:appendix_lectern",
+    "scriptorium:rebinding_table",
+    "scriptorium:grand_combiner_catalogue",
+    "scriptorium:processing_catalogue",
+    "scriptorium:sentinel_lectern",
+    "scriptorium:master_index",
+    "scriptorium:branch_library",
+    "scriptorium:library_charter",
+    "scriptorium:illuminated_index",
+    "scriptorium:spatial_lectern",
+    "scriptorium:binding_lectern",
+    "scriptorium:book_keeper_nest",
+    "scriptorium:dissolution_lectern",
+    "scriptorium:enchantment_catalogue",
+    "scriptorium:manifestation_lectern",
+    "scriptorium:manuscript_archive",
+    "scriptorium:scribes_desk",
+    "scriptorium:scriptorium_lectern",
+    "scriptorium:scriptorium_shelf",
+    "scriptorium:summoning_lectern",
+    "scriptorium:deposit_lectern",
+    "scriptorium:library_register",
+    "scriptorium:library_bell"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "scriptorium:block/familiars_font",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "scriptorium:block/familiars_font",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "scriptorium:block/familiars_font",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "scriptorium:block/familiars_font",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "fullness": "1"
+      },
+      "apply": {
+        "model": "scriptorium:block/font_liquid_1"
+      }
+    },
+    {
+      "when": {
+        "fullness": "2"
+      },
+      "apply": {
+        "model": "scriptorium:block/font_liquid_2"
+      }
+    },
+    {
+      "when": {
+        "fullness": "3"
+      },
+      "apply": {
+        "model": "scriptorium:block/font_liquid_3"
+      }
+    }
+  ]
+}

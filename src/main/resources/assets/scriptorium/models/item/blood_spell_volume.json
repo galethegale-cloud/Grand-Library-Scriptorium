@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "scriptorium:item/blood_spell_volume"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    " S ",
+    "PPP"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "scriptorium:gnosis"
+    },
+    "S": {
+      "item": "minecraft:chiseled_stone_bricks"
+    },
+    "P": {
+      "item": "minecraft:smooth_stone_slab"
+    }
+  },
+  "result": {
+    "id": "scriptorium:familiars_font",
+    "count": 1
+  }
+}

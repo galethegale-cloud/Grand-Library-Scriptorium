@@ -1,0 +1,31 @@
+{
+  "textures": {
+    "particle": "scriptorium:block/font_liquid",
+    "xp": "scriptorium:block/font_liquid"
+  },
+  "elements": [
+    {
+      "from": [
+        2.19,
+        9.959999999999999,
+        2.19
+      ],
+      "to": [
+        13.81,
+        10.04,
+        13.81
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#xp"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "scriptorium:enchanters_archive",
+    "scriptorium:familiars_font",
+    "scriptorium:lodestone_of_remembrance",
+    "scriptorium:sidereal_strut",
+    "scriptorium:sidereal_keystone",
+    "scriptorium:arcane_plinth",
+    "scriptorium:chorus_plinth",
+    "scriptorium:concordance_plinth",
+    "scriptorium:gnosis_conduit",
+    "scriptorium:large_armillary_sphere",
+    "scriptorium:ominous_plinth"
+  ]
+}

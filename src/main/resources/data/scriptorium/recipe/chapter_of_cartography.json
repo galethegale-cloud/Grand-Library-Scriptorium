@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "scriptorium:gnosis"
+    },
+    {
+      "item": "minecraft:cartography_table"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:chapter_of_cartography",
+    "count": 1
+  }
+}

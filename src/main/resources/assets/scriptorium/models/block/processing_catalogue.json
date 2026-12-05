@@ -1,0 +1,679 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "wood": "minecraft:block/stripped_dark_oak_log",
+    "trim": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "page": "scriptorium:block/vellum",
+    "iron": "minecraft:block/polished_deepslate",
+    "green": "minecraft:block/oxidized_copper",
+    "violet": "minecraft:block/purple_terracotta",
+    "wine": "minecraft:block/red_terracotta",
+    "blue": "minecraft:block/cyan_terracotta",
+    "signal": "minecraft:block/redstone_block",
+    "panel": "scriptorium:block/press_top"
+  },
+  "elements": [
+    {
+      "name": "processor cabinet",
+      "from": [
+        0.4,
+        0,
+        0.5
+      ],
+      "to": [
+        15.6,
+        15.5,
+        15.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "work surface",
+      "from": [
+        0,
+        14,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "lower drawer",
+      "from": [
+        1,
+        1,
+        0
+      ],
+      "to": [
+        15,
+        6,
+        0.7
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "drawer handle",
+      "from": [
+        6.2,
+        3,
+        -0.05
+      ],
+      "to": [
+        9.8,
+        3.8,
+        0.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "pattern recess",
+      "from": [
+        1,
+        7,
+        0
+      ],
+      "to": [
+        15,
+        13,
+        0.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#iron"
+        },
+        "down": {
+          "texture": "#iron"
+        },
+        "east": {
+          "texture": "#iron"
+        },
+        "west": {
+          "texture": "#iron"
+        },
+        "north": {
+          "texture": "#iron"
+        },
+        "south": {
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "name": "process binder leaves",
+      "from": [
+        2.2,
+        7.8,
+        0.12000000000000001
+      ],
+      "to": [
+        3.4,
+        12.0,
+        2.92
+      ],
+      "faces": {
+        "up": {
+          "texture": "#page"
+        },
+        "down": {
+          "texture": "#page"
+        },
+        "east": {
+          "texture": "#page"
+        },
+        "west": {
+          "texture": "#page"
+        },
+        "north": {
+          "texture": "#page"
+        },
+        "south": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "process binder spine",
+      "from": [
+        2,
+        7.6,
+        -0.08
+      ],
+      "to": [
+        3.5,
+        12.2,
+        0.32
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "process binder binding",
+      "from": [
+        2,
+        11.85,
+        -0.13
+      ],
+      "to": [
+        3.5,
+        12.059999999999999,
+        0.37
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "process binder leaves",
+      "from": [
+        4.2,
+        7.8,
+        0.12000000000000001
+      ],
+      "to": [
+        5.4,
+        12.0,
+        2.92
+      ],
+      "faces": {
+        "up": {
+          "texture": "#page"
+        },
+        "down": {
+          "texture": "#page"
+        },
+        "east": {
+          "texture": "#page"
+        },
+        "west": {
+          "texture": "#page"
+        },
+        "north": {
+          "texture": "#page"
+        },
+        "south": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "process binder spine",
+      "from": [
+        4,
+        7.6,
+        -0.08
+      ],
+      "to": [
+        5.5,
+        12.2,
+        0.32
+      ],
+      "faces": {
+        "up": {
+          "texture": "#wine"
+        },
+        "down": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "process binder binding",
+      "from": [
+        4,
+        11.85,
+        -0.13
+      ],
+      "to": [
+        5.5,
+        12.059999999999999,
+        0.37
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "process binder leaves",
+      "from": [
+        6.2,
+        7.8,
+        0.12000000000000001
+      ],
+      "to": [
+        7.4,
+        12.0,
+        2.92
+      ],
+      "faces": {
+        "up": {
+          "texture": "#page"
+        },
+        "down": {
+          "texture": "#page"
+        },
+        "east": {
+          "texture": "#page"
+        },
+        "west": {
+          "texture": "#page"
+        },
+        "north": {
+          "texture": "#page"
+        },
+        "south": {
+          "texture": "#page"
+        }
+      }
+    },
+    {
+      "name": "process binder spine",
+      "from": [
+        6,
+        7.6,
+        -0.08
+      ],
+      "to": [
+        7.5,
+        12.2,
+        0.32
+      ],
+      "faces": {
+        "up": {
+          "texture": "#blue"
+        },
+        "down": {
+          "texture": "#blue"
+        },
+        "east": {
+          "texture": "#blue"
+        },
+        "west": {
+          "texture": "#blue"
+        },
+        "north": {
+          "texture": "#blue"
+        },
+        "south": {
+          "texture": "#blue"
+        }
+      }
+    },
+    {
+      "name": "process binder binding",
+      "from": [
+        6,
+        11.85,
+        -0.13
+      ],
+      "to": [
+        7.5,
+        12.059999999999999,
+        0.37
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass wheel",
+      "from": [
+        9.7,
+        8.5,
+        -0.15
+      ],
+      "to": [
+        12.3,
+        9.5,
+        0.65
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass wheel",
+      "from": [
+        10.45,
+        7.8,
+        -0.17
+      ],
+      "to": [
+        11.55,
+        10.2,
+        0.65
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass wheel",
+      "from": [
+        11.2,
+        10.2,
+        -0.15
+      ],
+      "to": [
+        13.8,
+        11.2,
+        0.65
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "brass wheel",
+      "from": [
+        11.95,
+        9.5,
+        -0.17
+      ],
+      "to": [
+        13.05,
+        11.899999999999999,
+        0.65
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "input mark",
+      "from": [
+        3,
+        15.9,
+        6
+      ],
+      "to": [
+        5,
+        16.05,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "output mark",
+      "from": [
+        11,
+        15.9,
+        6
+      ],
+      "to": [
+        13,
+        16.05,
+        10
+      ],
+      "faces": {
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "B B",
+    "G G"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:book"
+    },
+    "G": {
+      "item": "scriptorium:gnosis"
+    }
+  },
+  "result": {
+    "id": "scriptorium:book_boots"
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_catalogue",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_catalogue",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_catalogue",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_catalogue",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot_0_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_0",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot_0_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_0",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot_0_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_0",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot_0_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_0",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot_1_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_1",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot_1_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot_1_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot_1_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot_2_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_2",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot_2_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot_2_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot_2_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot_3_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_3",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot_3_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot_3_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot_3_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot_4_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_4",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot_4_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot_4_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot_4_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "slot_5_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_5",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "slot_5_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "slot_5_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "slot_5_occupied": "true"
+      },
+      "apply": {
+        "model": "scriptorium:block/combiner_folio_5",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/appendix_side"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/appendix_side",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/appendix_side",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/appendix_side",
+      "y": 270
+    },
+    "facing=down": {
+      "model": "scriptorium:block/appendix_bottom"
+    },
+    "facing=up": {
+      "model": "scriptorium:block/appendix_top"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/gnosis_conduit"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/gnosis_conduit",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/gnosis_conduit",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/gnosis_conduit",
+      "y": 270
+    }
+  }
+}

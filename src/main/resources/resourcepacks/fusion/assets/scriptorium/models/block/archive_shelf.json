@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/chiseled_bookshelf",
+  "textures": {
+    "side": "scriptorium:block/connected_shelf_side",
+    "top": "scriptorium:block/shelf_top"
+  },
+  "loader": "fusion:model",
+  "type": "connecting",
+  "connections": {
+    "type": "is_same_block"
+  }
+}

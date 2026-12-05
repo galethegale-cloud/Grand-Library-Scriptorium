@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  G",
+    " B ",
+    "S  "
+  ],
+  "key": {
+    "G": {
+      "item": "scriptorium:gnosis"
+    },
+    "B": {
+      "item": "minecraft:book"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "scriptorium:recovery_wand"
+  }
+}

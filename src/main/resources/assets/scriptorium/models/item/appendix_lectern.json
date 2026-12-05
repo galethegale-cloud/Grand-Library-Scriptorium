@@ -1,0 +1,109 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "scriptorium:block/appendix_lectern",
+    "display": {
+      "gui": {
+        "rotation": [
+          30,
+          225,
+          0
+        ],
+        "scale": [
+          0.68,
+          0.68,
+          0.68
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          45,
+          0
+        ],
+        "scale": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "thirdperson_righthand": {
+        "rotation": [
+          75,
+          45,
+          0
+        ],
+        "translation": [
+          0,
+          2.5,
+          0
+        ],
+        "scale": [
+          0.375,
+          0.375,
+          0.375
+        ]
+      },
+      "ground": {
+        "translation": [
+          0,
+          3,
+          0
+        ],
+        "scale": [
+          0.25,
+          0.25,
+          0.25
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "scriptorium:item/appendix_lectern",
+        "particle": "#icon"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8.01
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            },
+            "north": {
+              "uv": [
+                16,
+                0,
+                0,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "textures": {
+    "particle": "scriptorium:item/appendix_lectern"
+  }
+}

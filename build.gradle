@@ -1,0 +1,63 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'dev.scriptorium'
+version = '1.0.0'
+base { archivesName = 'scriptorium-1.21.1' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+
+repositories {
+    maven { url = 'https://cursemaven.com'; content { includeGroup 'curse.maven' } }
+    maven { url = 'https://maven.blamejared.com' }
+    maven { url = 'https://maven.theillusivec4.top' }
+}
+dependencies {
+    ['Mek':'mekanism-268560:7904058', 'Ars':'ars-nouveau-401955:9521184', 'Iron':'irons-spells-n-spellbooks-855414:8680204'].each { key, artifact ->
+        if (findProperty('local'+key)) compileOnly files(property('local'+key))
+        else compileOnly('curse.maven:'+artifact) { transitive = false }
+    }
+    if (findProperty('localJei')) compileOnly files(property('localJei'))
+    else compileOnly 'mezz.jei:jei-1.21.1-neoforge-api:19.64.0.455'
+    if (findProperty('localCurios')) compileOnly files(property('localCurios'))
+    else compileOnly 'top.theillusivec4.curios:curios-neoforge:9.6.1+1.21.1'
+}
+
+sourceSets {
+    gameTest {
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += output + compileClasspath
+    }
+}
+
+neoForge {
+    version = '21.1.249'
+    mods {
+        scriptorium {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.gameTest
+        }
+    }
+    runs {
+        client {
+            client()
+            loadedMods = [mods.scriptorium]
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            loadedMods = [mods.scriptorium]
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'scriptorium'
+        }
+    }
+}
+
+tasks.named('jar') {
+    from('LICENSE') { into 'META-INF' }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

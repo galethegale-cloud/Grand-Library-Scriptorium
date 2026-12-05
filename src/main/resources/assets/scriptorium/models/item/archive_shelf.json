@@ -1,0 +1,63 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "minecraft:block/cube",
+    "textures": {
+      "particle": "scriptorium:block/shelf_side",
+      "up": "scriptorium:block/shelf_top",
+      "down": "scriptorium:block/shelf_top",
+      "north": "scriptorium:block/shelf_empty",
+      "south": "scriptorium:block/shelf_side",
+      "west": "scriptorium:block/shelf_side",
+      "east": "scriptorium:block/shelf_side"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "scriptorium:item/archive_shelf",
+        "particle": "#icon"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8.01
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            },
+            "north": {
+              "uv": [
+                16,
+                0,
+                0,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "textures": {
+    "particle": "scriptorium:item/archive_shelf"
+  }
+}

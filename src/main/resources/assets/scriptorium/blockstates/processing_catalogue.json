@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/processing_catalogue",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "scriptorium:block/processing_catalogue",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/processing_catalogue",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/processing_catalogue",
+      "y": 270
+    }
+  }
+}

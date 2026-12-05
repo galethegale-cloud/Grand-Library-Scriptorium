@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/master_index",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "scriptorium:block/master_index",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/master_index",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/master_index",
+      "y": 270
+    }
+  }
+}

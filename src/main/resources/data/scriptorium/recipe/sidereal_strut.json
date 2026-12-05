@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:sidereal_alloy"
+    },
+    {
+      "item": "scriptorium:sidereal_alloy"
+    },
+    {
+      "item": "minecraft:lightning_rod"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:sidereal_strut",
+    "count": 4
+  }
+}

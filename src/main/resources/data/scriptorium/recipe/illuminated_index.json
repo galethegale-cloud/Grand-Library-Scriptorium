@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AGA",
+    "PMP",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "G": {
+      "item": "minecraft:glow_ink_sac"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "M": {
+      "item": "minecraft:item_frame"
+    },
+    "S": {
+      "item": "minecraft:lectern"
+    }
+  },
+  "result": {
+    "id": "scriptorium:illuminated_index"
+  }
+}

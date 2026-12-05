@@ -1,0 +1,1210 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "wood": "minecraft:block/stripped_dark_oak_log",
+    "trim": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "paper": "scriptorium:block/vellum",
+    "leaves": "scriptorium:block/page_edges",
+    "green": "minecraft:block/oxidized_copper",
+    "plum": "minecraft:block/purple_terracotta",
+    "wine": "minecraft:block/red_terracotta",
+    "stone": "minecraft:block/polished_deepslate",
+    "inset": "minecraft:block/lodestone_side",
+    "glow": "minecraft:block/amethyst_block",
+    "copper": "minecraft:block/exposed_copper",
+    "ink": "minecraft:block/blue_terracotta",
+    "rim": "minecraft:block/dark_oak_planks"
+  },
+  "elements": [
+    {
+      "name": "plinth",
+      "from": [
+        0.5,
+        0,
+        0.5
+      ],
+      "to": [
+        15.5,
+        1.6,
+        15.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "back",
+      "from": [
+        1,
+        1.6,
+        12.8
+      ],
+      "to": [
+        15,
+        13.3,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "cabinet stile",
+      "from": [
+        1,
+        1.6,
+        1.2
+      ],
+      "to": [
+        1.95,
+        13.3,
+        14.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "cabinet stile",
+      "from": [
+        7.55,
+        1.6,
+        1.2
+      ],
+      "to": [
+        8.5,
+        13.3,
+        14.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "cabinet stile",
+      "from": [
+        14,
+        1.6,
+        1.2
+      ],
+      "to": [
+        14.95,
+        13.3,
+        14.6
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        }
+      }
+    },
+    {
+      "name": "upper cornice",
+      "from": [
+        0.5,
+        13.2,
+        0.7
+      ],
+      "to": [
+        15.5,
+        14.7,
+        15.4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#trim"
+        },
+        "up": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 bottom",
+      "from": [
+        2.3,
+        1.65,
+        2
+      ],
+      "to": [
+        7.0,
+        1.93,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 pages",
+      "from": [
+        2.53,
+        1.93,
+        2.18
+      ],
+      "to": [
+        6.88,
+        2.73,
+        11.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 cover",
+      "from": [
+        2.3,
+        2.73,
+        2
+      ],
+      "to": [
+        7.0,
+        3.01,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 spine",
+      "from": [
+        2.3,
+        1.8699999999999999,
+        2
+      ],
+      "to": [
+        2.5599999999999996,
+        2.77,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 bottom",
+      "from": [
+        2.3,
+        3.65,
+        3
+      ],
+      "to": [
+        7.0,
+        3.9299999999999997,
+        12.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 pages",
+      "from": [
+        2.53,
+        3.9299999999999997,
+        3.18
+      ],
+      "to": [
+        6.88,
+        4.73,
+        12.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 cover",
+      "from": [
+        2.3,
+        4.73,
+        3
+      ],
+      "to": [
+        7.0,
+        5.01,
+        12.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 spine",
+      "from": [
+        2.3,
+        3.87,
+        3
+      ],
+      "to": [
+        2.5599999999999996,
+        4.77,
+        12.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 bottom",
+      "from": [
+        2.3,
+        5.65,
+        2
+      ],
+      "to": [
+        7.0,
+        5.930000000000001,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 pages",
+      "from": [
+        2.53,
+        5.930000000000001,
+        2.18
+      ],
+      "to": [
+        6.88,
+        6.73,
+        11.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 cover",
+      "from": [
+        2.3,
+        6.73,
+        2
+      ],
+      "to": [
+        7.0,
+        7.010000000000001,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 spine",
+      "from": [
+        2.3,
+        5.87,
+        2
+      ],
+      "to": [
+        2.5599999999999996,
+        6.7700000000000005,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "north": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "name": "catalogue label",
+      "from": [
+        2.9499999999999997,
+        8.45,
+        12.5
+      ],
+      "to": [
+        6.3999999999999995,
+        10.1,
+        12.8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label inset",
+      "from": [
+        3.23,
+        8.75,
+        12.43
+      ],
+      "to": [
+        6.1,
+        9.8,
+        12.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#paper"
+        },
+        "up": {
+          "texture": "#paper"
+        },
+        "north": {
+          "texture": "#paper"
+        },
+        "south": {
+          "texture": "#paper"
+        },
+        "west": {
+          "texture": "#paper"
+        },
+        "east": {
+          "texture": "#paper"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 bottom",
+      "from": [
+        8.9,
+        1.65,
+        2
+      ],
+      "to": [
+        13.600000000000001,
+        1.93,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plum"
+        },
+        "up": {
+          "texture": "#plum"
+        },
+        "north": {
+          "texture": "#plum"
+        },
+        "south": {
+          "texture": "#plum"
+        },
+        "west": {
+          "texture": "#plum"
+        },
+        "east": {
+          "texture": "#plum"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 pages",
+      "from": [
+        9.13,
+        1.93,
+        2.18
+      ],
+      "to": [
+        13.480000000000002,
+        2.73,
+        11.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 cover",
+      "from": [
+        8.9,
+        2.73,
+        2
+      ],
+      "to": [
+        13.600000000000001,
+        3.01,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plum"
+        },
+        "up": {
+          "texture": "#plum"
+        },
+        "north": {
+          "texture": "#plum"
+        },
+        "south": {
+          "texture": "#plum"
+        },
+        "west": {
+          "texture": "#plum"
+        },
+        "east": {
+          "texture": "#plum"
+        }
+      }
+    },
+    {
+      "name": "filed folio 0 spine",
+      "from": [
+        8.9,
+        1.8699999999999999,
+        2
+      ],
+      "to": [
+        9.16,
+        2.77,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plum"
+        },
+        "up": {
+          "texture": "#plum"
+        },
+        "north": {
+          "texture": "#plum"
+        },
+        "south": {
+          "texture": "#plum"
+        },
+        "west": {
+          "texture": "#plum"
+        },
+        "east": {
+          "texture": "#plum"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 bottom",
+      "from": [
+        8.9,
+        3.65,
+        3
+      ],
+      "to": [
+        13.600000000000001,
+        3.9299999999999997,
+        12.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 pages",
+      "from": [
+        9.13,
+        3.9299999999999997,
+        3.18
+      ],
+      "to": [
+        13.480000000000002,
+        4.73,
+        12.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 cover",
+      "from": [
+        8.9,
+        4.73,
+        3
+      ],
+      "to": [
+        13.600000000000001,
+        5.01,
+        12.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "filed folio 1 spine",
+      "from": [
+        8.9,
+        3.87,
+        3
+      ],
+      "to": [
+        9.16,
+        4.77,
+        12.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#wine"
+        },
+        "up": {
+          "texture": "#wine"
+        },
+        "north": {
+          "texture": "#wine"
+        },
+        "south": {
+          "texture": "#wine"
+        },
+        "west": {
+          "texture": "#wine"
+        },
+        "east": {
+          "texture": "#wine"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 bottom",
+      "from": [
+        8.9,
+        5.65,
+        2
+      ],
+      "to": [
+        13.600000000000001,
+        5.930000000000001,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plum"
+        },
+        "up": {
+          "texture": "#plum"
+        },
+        "north": {
+          "texture": "#plum"
+        },
+        "south": {
+          "texture": "#plum"
+        },
+        "west": {
+          "texture": "#plum"
+        },
+        "east": {
+          "texture": "#plum"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 pages",
+      "from": [
+        9.13,
+        5.930000000000001,
+        2.18
+      ],
+      "to": [
+        13.480000000000002,
+        6.73,
+        11.02
+      ],
+      "faces": {
+        "down": {
+          "texture": "#leaves"
+        },
+        "up": {
+          "texture": "#leaves"
+        },
+        "north": {
+          "texture": "#leaves"
+        },
+        "south": {
+          "texture": "#leaves"
+        },
+        "west": {
+          "texture": "#leaves"
+        },
+        "east": {
+          "texture": "#leaves"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 cover",
+      "from": [
+        8.9,
+        6.73,
+        2
+      ],
+      "to": [
+        13.600000000000001,
+        7.010000000000001,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plum"
+        },
+        "up": {
+          "texture": "#plum"
+        },
+        "north": {
+          "texture": "#plum"
+        },
+        "south": {
+          "texture": "#plum"
+        },
+        "west": {
+          "texture": "#plum"
+        },
+        "east": {
+          "texture": "#plum"
+        }
+      }
+    },
+    {
+      "name": "filed folio 2 spine",
+      "from": [
+        8.9,
+        5.87,
+        2
+      ],
+      "to": [
+        9.16,
+        6.7700000000000005,
+        11.2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#plum"
+        },
+        "up": {
+          "texture": "#plum"
+        },
+        "north": {
+          "texture": "#plum"
+        },
+        "south": {
+          "texture": "#plum"
+        },
+        "west": {
+          "texture": "#plum"
+        },
+        "east": {
+          "texture": "#plum"
+        }
+      }
+    },
+    {
+      "name": "catalogue label",
+      "from": [
+        9.55,
+        8.45,
+        12.5
+      ],
+      "to": [
+        13.0,
+        10.1,
+        12.8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "label inset",
+      "from": [
+        9.83,
+        8.75,
+        12.43
+      ],
+      "to": [
+        12.7,
+        9.8,
+        12.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#paper"
+        },
+        "up": {
+          "texture": "#paper"
+        },
+        "north": {
+          "texture": "#paper"
+        },
+        "south": {
+          "texture": "#paper"
+        },
+        "west": {
+          "texture": "#paper"
+        },
+        "east": {
+          "texture": "#paper"
+        }
+      }
+    },
+    {
+      "name": "clasp",
+      "from": [
+        7.05,
+        6.1,
+        0.8
+      ],
+      "to": [
+        9.05,
+        9,
+        1.3
+      ],
+      "faces": {
+        "down": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "north": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "bond stone",
+      "from": [
+        7.49,
+        6.65,
+        0.55
+      ],
+      "to": [
+        8.62,
+        8.5,
+        0.82
+      ],
+      "faces": {
+        "down": {
+          "texture": "#glow"
+        },
+        "up": {
+          "texture": "#glow"
+        },
+        "north": {
+          "texture": "#glow"
+        },
+        "south": {
+          "texture": "#glow"
+        },
+        "west": {
+          "texture": "#glow"
+        },
+        "east": {
+          "texture": "#glow"
+        }
+      }
+    }
+  ]
+}

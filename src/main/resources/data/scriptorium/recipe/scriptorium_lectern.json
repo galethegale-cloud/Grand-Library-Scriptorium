@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "scriptorium:master_index"
+    },
+    {
+      "item": "minecraft:lectern"
+    },
+    {
+      "item": "scriptorium:gnosis"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "result": {
+    "id": "scriptorium:scriptorium_lectern",
+    "count": 1
+  }
+}

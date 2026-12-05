@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/illuminated_index"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/illuminated_index",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/illuminated_index",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/illuminated_index",
+      "y": 270
+    }
+  }
+}

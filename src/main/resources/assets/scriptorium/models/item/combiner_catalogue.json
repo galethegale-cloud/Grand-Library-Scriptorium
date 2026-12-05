@@ -1,0 +1,1918 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "base": {
+    "parent": "minecraft:block/block",
+    "textures": {
+      "particle": "minecraft:block/spruce_planks",
+      "wood": "minecraft:block/stripped_dark_oak_log",
+      "trim": "minecraft:block/spruce_planks",
+      "brass": "scriptorium:block/dull_brass",
+      "page": "scriptorium:block/vellum",
+      "iron": "minecraft:block/polished_deepslate",
+      "green": "minecraft:block/oxidized_copper",
+      "violet": "minecraft:block/purple_terracotta",
+      "wine": "minecraft:block/red_terracotta",
+      "blue": "minecraft:block/cyan_terracotta",
+      "signal": "minecraft:block/redstone_block",
+      "panel": "scriptorium:block/press_top"
+    },
+    "elements": [
+      {
+        "name": "oak back",
+        "from": [
+          0,
+          0,
+          13
+        ],
+        "to": [
+          16,
+          16,
+          16
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wood"
+          },
+          "down": {
+            "texture": "#wood"
+          },
+          "east": {
+            "texture": "#wood"
+          },
+          "west": {
+            "texture": "#wood"
+          },
+          "north": {
+            "texture": "#wood"
+          },
+          "south": {
+            "texture": "#wood"
+          }
+        }
+      },
+      {
+        "name": "left stile",
+        "from": [
+          0,
+          0,
+          0.4
+        ],
+        "to": [
+          1,
+          16,
+          13
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wood"
+          },
+          "down": {
+            "texture": "#wood"
+          },
+          "east": {
+            "texture": "#wood"
+          },
+          "west": {
+            "texture": "#wood"
+          },
+          "north": {
+            "texture": "#wood"
+          },
+          "south": {
+            "texture": "#wood"
+          }
+        }
+      },
+      {
+        "name": "right stile",
+        "from": [
+          15,
+          0,
+          0.4
+        ],
+        "to": [
+          16,
+          16,
+          13
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wood"
+          },
+          "down": {
+            "texture": "#wood"
+          },
+          "east": {
+            "texture": "#wood"
+          },
+          "west": {
+            "texture": "#wood"
+          },
+          "north": {
+            "texture": "#wood"
+          },
+          "south": {
+            "texture": "#wood"
+          }
+        }
+      },
+      {
+        "name": "spruce shelf",
+        "from": [
+          0,
+          0,
+          0.05
+        ],
+        "to": [
+          16,
+          1.5,
+          14
+        ],
+        "faces": {
+          "up": {
+            "texture": "#trim"
+          },
+          "down": {
+            "texture": "#trim"
+          },
+          "east": {
+            "texture": "#trim"
+          },
+          "west": {
+            "texture": "#trim"
+          },
+          "north": {
+            "texture": "#trim"
+          },
+          "south": {
+            "texture": "#trim"
+          }
+        }
+      },
+      {
+        "name": "spruce shelf",
+        "from": [
+          0,
+          7.4,
+          0.05
+        ],
+        "to": [
+          16,
+          8.5,
+          14
+        ],
+        "faces": {
+          "up": {
+            "texture": "#trim"
+          },
+          "down": {
+            "texture": "#trim"
+          },
+          "east": {
+            "texture": "#trim"
+          },
+          "west": {
+            "texture": "#trim"
+          },
+          "north": {
+            "texture": "#trim"
+          },
+          "south": {
+            "texture": "#trim"
+          }
+        }
+      },
+      {
+        "name": "spruce shelf",
+        "from": [
+          0,
+          14.7,
+          0.05
+        ],
+        "to": [
+          16,
+          16.0,
+          14
+        ],
+        "faces": {
+          "up": {
+            "texture": "#trim"
+          },
+          "down": {
+            "texture": "#trim"
+          },
+          "east": {
+            "texture": "#trim"
+          },
+          "west": {
+            "texture": "#trim"
+          },
+          "north": {
+            "texture": "#trim"
+          },
+          "south": {
+            "texture": "#trim"
+          }
+        }
+      },
+      {
+        "name": "folio divider",
+        "from": [
+          5.65,
+          1.5,
+          1.4
+        ],
+        "to": [
+          6.03,
+          14.7,
+          13
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wood"
+          },
+          "down": {
+            "texture": "#wood"
+          },
+          "east": {
+            "texture": "#wood"
+          },
+          "west": {
+            "texture": "#wood"
+          },
+          "north": {
+            "texture": "#wood"
+          },
+          "south": {
+            "texture": "#wood"
+          }
+        }
+      },
+      {
+        "name": "folio divider",
+        "from": [
+          10,
+          1.5,
+          1.4
+        ],
+        "to": [
+          10.38,
+          14.7,
+          13
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wood"
+          },
+          "down": {
+            "texture": "#wood"
+          },
+          "east": {
+            "texture": "#wood"
+          },
+          "west": {
+            "texture": "#wood"
+          },
+          "north": {
+            "texture": "#wood"
+          },
+          "south": {
+            "texture": "#wood"
+          }
+        }
+      },
+      {
+        "name": "brass corner",
+        "from": [
+          0.1,
+          0.22,
+          -0.05
+        ],
+        "to": [
+          1.1,
+          0.94,
+          0.45
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass corner",
+        "from": [
+          0.1,
+          15.02,
+          -0.05
+        ],
+        "to": [
+          1.1,
+          15.74,
+          0.45
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass corner",
+        "from": [
+          14.9,
+          0.22,
+          -0.05
+        ],
+        "to": [
+          15.9,
+          0.94,
+          0.45
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass corner",
+        "from": [
+          14.9,
+          15.02,
+          -0.05
+        ],
+        "to": [
+          15.9,
+          15.74,
+          0.45
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "label holder",
+        "from": [
+          6,
+          7.48,
+          -0.09
+        ],
+        "to": [
+          10,
+          8.36,
+          0.2
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "vellum label",
+        "from": [
+          6.4,
+          7.69,
+          -0.12
+        ],
+        "to": [
+          9.6,
+          8.16,
+          -0.08
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "bound vellum leaves",
+        "from": [
+          10.92,
+          8.709999999999999,
+          2
+        ],
+        "to": [
+          13.66,
+          13.75,
+          10.8
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "front board",
+        "from": [
+          10.78,
+          8.54,
+          1.62
+        ],
+        "to": [
+          13.82,
+          13.94,
+          2.05
+        ],
+        "faces": {
+          "up": {
+            "texture": "#green"
+          },
+          "down": {
+            "texture": "#green"
+          },
+          "east": {
+            "texture": "#green"
+          },
+          "west": {
+            "texture": "#green"
+          },
+          "north": {
+            "texture": "#green"
+          },
+          "south": {
+            "texture": "#green"
+          }
+        }
+      },
+      {
+        "name": "cloth spine",
+        "from": [
+          10.78,
+          8.54,
+          1.7
+        ],
+        "to": [
+          11.129999999999999,
+          13.94,
+          10.94
+        ],
+        "faces": {
+          "up": {
+            "texture": "#green"
+          },
+          "down": {
+            "texture": "#green"
+          },
+          "east": {
+            "texture": "#green"
+          },
+          "west": {
+            "texture": "#green"
+          },
+          "north": {
+            "texture": "#green"
+          },
+          "south": {
+            "texture": "#green"
+          }
+        }
+      },
+      {
+        "name": "back board",
+        "from": [
+          10.78,
+          8.54,
+          10.72
+        ],
+        "to": [
+          13.82,
+          13.94,
+          11.06
+        ],
+        "faces": {
+          "up": {
+            "texture": "#green"
+          },
+          "down": {
+            "texture": "#green"
+          },
+          "east": {
+            "texture": "#green"
+          },
+          "west": {
+            "texture": "#green"
+          },
+          "north": {
+            "texture": "#green"
+          },
+          "south": {
+            "texture": "#green"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          10.92,
+          9.09,
+          1.52
+        ],
+        "to": [
+          13.68,
+          9.45,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          10.92,
+          12.919999999999998,
+          1.52
+        ],
+        "to": [
+          13.68,
+          13.279999999999998,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "spine title",
+        "from": [
+          11.51,
+          10.719999999999999,
+          1.5
+        ],
+        "to": [
+          13.209999999999999,
+          11.819999999999999,
+          1.65
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "bound vellum leaves",
+        "from": [
+          6.54,
+          8.709999999999999,
+          2
+        ],
+        "to": [
+          9.280000000000001,
+          13.75,
+          10.8
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "front board",
+        "from": [
+          6.4,
+          8.54,
+          1.62
+        ],
+        "to": [
+          9.440000000000001,
+          13.94,
+          2.05
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wine"
+          },
+          "down": {
+            "texture": "#wine"
+          },
+          "east": {
+            "texture": "#wine"
+          },
+          "west": {
+            "texture": "#wine"
+          },
+          "north": {
+            "texture": "#wine"
+          },
+          "south": {
+            "texture": "#wine"
+          }
+        }
+      },
+      {
+        "name": "cloth spine",
+        "from": [
+          6.4,
+          8.54,
+          1.7
+        ],
+        "to": [
+          6.75,
+          13.94,
+          10.94
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wine"
+          },
+          "down": {
+            "texture": "#wine"
+          },
+          "east": {
+            "texture": "#wine"
+          },
+          "west": {
+            "texture": "#wine"
+          },
+          "north": {
+            "texture": "#wine"
+          },
+          "south": {
+            "texture": "#wine"
+          }
+        }
+      },
+      {
+        "name": "back board",
+        "from": [
+          6.4,
+          8.54,
+          10.72
+        ],
+        "to": [
+          9.440000000000001,
+          13.94,
+          11.06
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wine"
+          },
+          "down": {
+            "texture": "#wine"
+          },
+          "east": {
+            "texture": "#wine"
+          },
+          "west": {
+            "texture": "#wine"
+          },
+          "north": {
+            "texture": "#wine"
+          },
+          "south": {
+            "texture": "#wine"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          6.54,
+          9.09,
+          1.52
+        ],
+        "to": [
+          9.3,
+          9.45,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          6.54,
+          12.919999999999998,
+          1.52
+        ],
+        "to": [
+          9.3,
+          13.279999999999998,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "spine title",
+        "from": [
+          7.130000000000001,
+          10.719999999999999,
+          1.5
+        ],
+        "to": [
+          8.83,
+          11.819999999999999,
+          1.65
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "bound vellum leaves",
+        "from": [
+          1.9900000000000002,
+          8.709999999999999,
+          2
+        ],
+        "to": [
+          4.73,
+          13.75,
+          10.8
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "front board",
+        "from": [
+          1.85,
+          8.54,
+          1.62
+        ],
+        "to": [
+          4.890000000000001,
+          13.94,
+          2.05
+        ],
+        "faces": {
+          "up": {
+            "texture": "#blue"
+          },
+          "down": {
+            "texture": "#blue"
+          },
+          "east": {
+            "texture": "#blue"
+          },
+          "west": {
+            "texture": "#blue"
+          },
+          "north": {
+            "texture": "#blue"
+          },
+          "south": {
+            "texture": "#blue"
+          }
+        }
+      },
+      {
+        "name": "cloth spine",
+        "from": [
+          1.85,
+          8.54,
+          1.7
+        ],
+        "to": [
+          2.2,
+          13.94,
+          10.94
+        ],
+        "faces": {
+          "up": {
+            "texture": "#blue"
+          },
+          "down": {
+            "texture": "#blue"
+          },
+          "east": {
+            "texture": "#blue"
+          },
+          "west": {
+            "texture": "#blue"
+          },
+          "north": {
+            "texture": "#blue"
+          },
+          "south": {
+            "texture": "#blue"
+          }
+        }
+      },
+      {
+        "name": "back board",
+        "from": [
+          1.85,
+          8.54,
+          10.72
+        ],
+        "to": [
+          4.890000000000001,
+          13.94,
+          11.06
+        ],
+        "faces": {
+          "up": {
+            "texture": "#blue"
+          },
+          "down": {
+            "texture": "#blue"
+          },
+          "east": {
+            "texture": "#blue"
+          },
+          "west": {
+            "texture": "#blue"
+          },
+          "north": {
+            "texture": "#blue"
+          },
+          "south": {
+            "texture": "#blue"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          1.9900000000000002,
+          9.09,
+          1.52
+        ],
+        "to": [
+          4.75,
+          9.45,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          1.9900000000000002,
+          12.919999999999998,
+          1.52
+        ],
+        "to": [
+          4.75,
+          13.279999999999998,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "spine title",
+        "from": [
+          2.58,
+          10.719999999999999,
+          1.5
+        ],
+        "to": [
+          4.28,
+          11.819999999999999,
+          1.65
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "bound vellum leaves",
+        "from": [
+          10.92,
+          1.71,
+          2
+        ],
+        "to": [
+          13.66,
+          6.75,
+          10.8
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "front board",
+        "from": [
+          10.78,
+          1.54,
+          1.62
+        ],
+        "to": [
+          13.82,
+          6.94,
+          2.05
+        ],
+        "faces": {
+          "up": {
+            "texture": "#violet"
+          },
+          "down": {
+            "texture": "#violet"
+          },
+          "east": {
+            "texture": "#violet"
+          },
+          "west": {
+            "texture": "#violet"
+          },
+          "north": {
+            "texture": "#violet"
+          },
+          "south": {
+            "texture": "#violet"
+          }
+        }
+      },
+      {
+        "name": "cloth spine",
+        "from": [
+          10.78,
+          1.54,
+          1.7
+        ],
+        "to": [
+          11.129999999999999,
+          6.94,
+          10.94
+        ],
+        "faces": {
+          "up": {
+            "texture": "#violet"
+          },
+          "down": {
+            "texture": "#violet"
+          },
+          "east": {
+            "texture": "#violet"
+          },
+          "west": {
+            "texture": "#violet"
+          },
+          "north": {
+            "texture": "#violet"
+          },
+          "south": {
+            "texture": "#violet"
+          }
+        }
+      },
+      {
+        "name": "back board",
+        "from": [
+          10.78,
+          1.54,
+          10.72
+        ],
+        "to": [
+          13.82,
+          6.94,
+          11.06
+        ],
+        "faces": {
+          "up": {
+            "texture": "#violet"
+          },
+          "down": {
+            "texture": "#violet"
+          },
+          "east": {
+            "texture": "#violet"
+          },
+          "west": {
+            "texture": "#violet"
+          },
+          "north": {
+            "texture": "#violet"
+          },
+          "south": {
+            "texture": "#violet"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          10.92,
+          2.09,
+          1.52
+        ],
+        "to": [
+          13.68,
+          2.4499999999999997,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          10.92,
+          5.92,
+          1.52
+        ],
+        "to": [
+          13.68,
+          6.28,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "spine title",
+        "from": [
+          11.51,
+          3.72,
+          1.5
+        ],
+        "to": [
+          13.209999999999999,
+          4.82,
+          1.65
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "bound vellum leaves",
+        "from": [
+          6.54,
+          1.71,
+          2
+        ],
+        "to": [
+          9.280000000000001,
+          6.75,
+          10.8
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "front board",
+        "from": [
+          6.4,
+          1.54,
+          1.62
+        ],
+        "to": [
+          9.440000000000001,
+          6.94,
+          2.05
+        ],
+        "faces": {
+          "up": {
+            "texture": "#green"
+          },
+          "down": {
+            "texture": "#green"
+          },
+          "east": {
+            "texture": "#green"
+          },
+          "west": {
+            "texture": "#green"
+          },
+          "north": {
+            "texture": "#green"
+          },
+          "south": {
+            "texture": "#green"
+          }
+        }
+      },
+      {
+        "name": "cloth spine",
+        "from": [
+          6.4,
+          1.54,
+          1.7
+        ],
+        "to": [
+          6.75,
+          6.94,
+          10.94
+        ],
+        "faces": {
+          "up": {
+            "texture": "#green"
+          },
+          "down": {
+            "texture": "#green"
+          },
+          "east": {
+            "texture": "#green"
+          },
+          "west": {
+            "texture": "#green"
+          },
+          "north": {
+            "texture": "#green"
+          },
+          "south": {
+            "texture": "#green"
+          }
+        }
+      },
+      {
+        "name": "back board",
+        "from": [
+          6.4,
+          1.54,
+          10.72
+        ],
+        "to": [
+          9.440000000000001,
+          6.94,
+          11.06
+        ],
+        "faces": {
+          "up": {
+            "texture": "#green"
+          },
+          "down": {
+            "texture": "#green"
+          },
+          "east": {
+            "texture": "#green"
+          },
+          "west": {
+            "texture": "#green"
+          },
+          "north": {
+            "texture": "#green"
+          },
+          "south": {
+            "texture": "#green"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          6.54,
+          2.09,
+          1.52
+        ],
+        "to": [
+          9.3,
+          2.4499999999999997,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          6.54,
+          5.92,
+          1.52
+        ],
+        "to": [
+          9.3,
+          6.28,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "spine title",
+        "from": [
+          7.130000000000001,
+          3.72,
+          1.5
+        ],
+        "to": [
+          8.83,
+          4.82,
+          1.65
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "bound vellum leaves",
+        "from": [
+          1.9900000000000002,
+          1.71,
+          2
+        ],
+        "to": [
+          4.73,
+          6.75,
+          10.8
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      },
+      {
+        "name": "front board",
+        "from": [
+          1.85,
+          1.54,
+          1.62
+        ],
+        "to": [
+          4.890000000000001,
+          6.94,
+          2.05
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wine"
+          },
+          "down": {
+            "texture": "#wine"
+          },
+          "east": {
+            "texture": "#wine"
+          },
+          "west": {
+            "texture": "#wine"
+          },
+          "north": {
+            "texture": "#wine"
+          },
+          "south": {
+            "texture": "#wine"
+          }
+        }
+      },
+      {
+        "name": "cloth spine",
+        "from": [
+          1.85,
+          1.54,
+          1.7
+        ],
+        "to": [
+          2.2,
+          6.94,
+          10.94
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wine"
+          },
+          "down": {
+            "texture": "#wine"
+          },
+          "east": {
+            "texture": "#wine"
+          },
+          "west": {
+            "texture": "#wine"
+          },
+          "north": {
+            "texture": "#wine"
+          },
+          "south": {
+            "texture": "#wine"
+          }
+        }
+      },
+      {
+        "name": "back board",
+        "from": [
+          1.85,
+          1.54,
+          10.72
+        ],
+        "to": [
+          4.890000000000001,
+          6.94,
+          11.06
+        ],
+        "faces": {
+          "up": {
+            "texture": "#wine"
+          },
+          "down": {
+            "texture": "#wine"
+          },
+          "east": {
+            "texture": "#wine"
+          },
+          "west": {
+            "texture": "#wine"
+          },
+          "north": {
+            "texture": "#wine"
+          },
+          "south": {
+            "texture": "#wine"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          1.9900000000000002,
+          2.09,
+          1.52
+        ],
+        "to": [
+          4.75,
+          2.4499999999999997,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "brass binding",
+        "from": [
+          1.9900000000000002,
+          5.92,
+          1.52
+        ],
+        "to": [
+          4.75,
+          6.28,
+          1.69
+        ],
+        "faces": {
+          "up": {
+            "texture": "#brass"
+          },
+          "down": {
+            "texture": "#brass"
+          },
+          "east": {
+            "texture": "#brass"
+          },
+          "west": {
+            "texture": "#brass"
+          },
+          "north": {
+            "texture": "#brass"
+          },
+          "south": {
+            "texture": "#brass"
+          }
+        }
+      },
+      {
+        "name": "spine title",
+        "from": [
+          2.58,
+          3.72,
+          1.5
+        ],
+        "to": [
+          4.28,
+          4.82,
+          1.65
+        ],
+        "faces": {
+          "up": {
+            "texture": "#page"
+          },
+          "down": {
+            "texture": "#page"
+          },
+          "east": {
+            "texture": "#page"
+          },
+          "west": {
+            "texture": "#page"
+          },
+          "north": {
+            "texture": "#page"
+          },
+          "south": {
+            "texture": "#page"
+          }
+        }
+      }
+    ]
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "scriptorium:item/combiner_catalogue",
+        "particle": "#icon"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8.01
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            },
+            "north": {
+              "uv": [
+                16,
+                0,
+                0,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "textures": {
+    "particle": "scriptorium:item/combiner_catalogue"
+  }
+}

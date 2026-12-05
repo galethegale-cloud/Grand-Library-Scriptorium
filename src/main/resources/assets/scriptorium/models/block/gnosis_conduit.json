@@ -1,0 +1,252 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/spruce_planks",
+    "dark": "minecraft:block/stripped_dark_oak_log",
+    "wood": "minecraft:block/spruce_planks",
+    "brass": "scriptorium:block/dull_brass",
+    "copper": "minecraft:block/exposed_copper",
+    "ink": "minecraft:block/blue_terracotta",
+    "velvet": "minecraft:block/purple_terracotta",
+    "sheet": "scriptorium:block/vellum",
+    "pages": "scriptorium:block/page_edges",
+    "teal": "minecraft:block/oxidized_copper",
+    "wine": "minecraft:block/red_terracotta",
+    "gem": "minecraft:block/amethyst_block",
+    "stone": "minecraft:block/polished_deepslate",
+    "writing": "scriptorium:block/open_pages"
+  },
+  "elements": [
+    {
+      "name": "sill",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2.4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stone"
+        },
+        "east": {
+          "texture": "#stone"
+        },
+        "south": {
+          "texture": "#stone"
+        },
+        "west": {
+          "texture": "#stone"
+        },
+        "up": {
+          "texture": "#stone"
+        },
+        "down": {
+          "texture": "#stone"
+        }
+      }
+    },
+    {
+      "name": "inlaid bed",
+      "from": [
+        0.6,
+        2.4,
+        0.6
+      ],
+      "to": [
+        15.4,
+        2.8,
+        15.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ink"
+        },
+        "east": {
+          "texture": "#ink"
+        },
+        "south": {
+          "texture": "#ink"
+        },
+        "west": {
+          "texture": "#ink"
+        },
+        "up": {
+          "texture": "#ink"
+        },
+        "down": {
+          "texture": "#ink"
+        }
+      }
+    },
+    {
+      "name": "cross channel",
+      "from": [
+        6.2,
+        2.8,
+        0
+      ],
+      "to": [
+        9.8,
+        3.2,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "cross channel",
+      "from": [
+        0,
+        2.8,
+        6.2
+      ],
+      "to": [
+        16,
+        3.2,
+        9.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#brass"
+        },
+        "east": {
+          "texture": "#brass"
+        },
+        "south": {
+          "texture": "#brass"
+        },
+        "west": {
+          "texture": "#brass"
+        },
+        "up": {
+          "texture": "#brass"
+        },
+        "down": {
+          "texture": "#brass"
+        }
+      }
+    },
+    {
+      "name": "gnosis trace",
+      "from": [
+        7.25,
+        3.2,
+        0
+      ],
+      "to": [
+        8.75,
+        3.4,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#teal"
+        },
+        "east": {
+          "texture": "#teal"
+        },
+        "south": {
+          "texture": "#teal"
+        },
+        "west": {
+          "texture": "#teal"
+        },
+        "up": {
+          "texture": "#teal"
+        },
+        "down": {
+          "texture": "#teal"
+        }
+      }
+    },
+    {
+      "name": "gnosis trace",
+      "from": [
+        0,
+        3.2,
+        7.25
+      ],
+      "to": [
+        16,
+        3.4,
+        8.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#teal"
+        },
+        "east": {
+          "texture": "#teal"
+        },
+        "south": {
+          "texture": "#teal"
+        },
+        "west": {
+          "texture": "#teal"
+        },
+        "up": {
+          "texture": "#teal"
+        },
+        "down": {
+          "texture": "#teal"
+        }
+      }
+    },
+    {
+      "name": "focus",
+      "from": [
+        6.15,
+        3.45,
+        6.15
+      ],
+      "to": [
+        9.85,
+        4,
+        9.85
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gem"
+        },
+        "east": {
+          "texture": "#gem"
+        },
+        "south": {
+          "texture": "#gem"
+        },
+        "west": {
+          "texture": "#gem"
+        },
+        "up": {
+          "texture": "#gem"
+        },
+        "down": {
+          "texture": "#gem"
+        }
+      }
+    }
+  ]
+}

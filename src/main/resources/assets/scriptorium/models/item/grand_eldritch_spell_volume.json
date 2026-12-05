@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "scriptorium:item/grand_eldritch_spell_volume"
+  }
+}

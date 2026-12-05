@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/dissolution_lectern"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/dissolution_lectern",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/dissolution_lectern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/dissolution_lectern",
+      "y": 270
+    }
+  }
+}

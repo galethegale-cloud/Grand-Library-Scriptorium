@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "scriptorium:block/sidereal_keystone"
+    },
+    "axis=y": {
+      "model": "scriptorium:block/sidereal_keystone"
+    },
+    "axis=z": {
+      "model": "scriptorium:block/sidereal_keystone"
+    }
+  }
+}

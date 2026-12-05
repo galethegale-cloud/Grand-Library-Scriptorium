@@ -1,0 +1,67 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "scriptorium:item/book_shield_base"
+  },
+  "perspectives": {
+    "gui": {
+      "gui_light": "front",
+      "textures": {
+        "icon": "scriptorium:item/book_shield",
+        "particle": "#icon"
+      },
+      "elements": [
+        {
+          "from": [
+            0,
+            0,
+            8
+          ],
+          "to": [
+            16,
+            16,
+            8.01
+          ],
+          "shade": false,
+          "faces": {
+            "south": {
+              "uv": [
+                0,
+                0,
+                16,
+                16
+              ],
+              "texture": "#icon"
+            },
+            "north": {
+              "uv": [
+                16,
+                0,
+                0,
+                16
+              ],
+              "texture": "#icon"
+            }
+          }
+        }
+      ]
+    },
+    "ground": {
+      "parent": "scriptorium:item/book_shield_display"
+    },
+    "fixed": {
+      "parent": "scriptorium:item/book_shield_display"
+    }
+  },
+  "textures": {
+    "particle": "scriptorium:item/book_shield"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "blocking": 1
+      },
+      "model": "scriptorium:item/book_shield_blocking"
+    }
+  ]
+}

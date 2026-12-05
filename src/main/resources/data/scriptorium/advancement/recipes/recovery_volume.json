@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gnosis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "scriptorium:gnosis"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_gnosis"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "scriptorium:recovery_volume"
+    ]
+  }
+}

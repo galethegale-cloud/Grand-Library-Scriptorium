@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/book_keeper_nest"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/book_keeper_nest",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/book_keeper_nest",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/book_keeper_nest",
+      "y": 270
+    }
+  }
+}

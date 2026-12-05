@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "metal": "scriptorium:block/sidereal_brushed",
+    "joint": "scriptorium:block/sidereal_joint",
+    "particle": "scriptorium:block/sidereal_brushed"
+  },
+  "elements": [
+    {
+      "name": "cast corner",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#joint"
+        },
+        "down": {
+          "texture": "#joint"
+        },
+        "north": {
+          "texture": "#joint"
+        },
+        "south": {
+          "texture": "#joint"
+        },
+        "east": {
+          "texture": "#joint"
+        },
+        "west": {
+          "texture": "#joint"
+        }
+      }
+    }
+  ]
+}

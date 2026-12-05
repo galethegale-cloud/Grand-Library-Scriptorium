@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/branch_library"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/branch_library",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/branch_library",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/branch_library",
+      "y": 270
+    }
+  }
+}

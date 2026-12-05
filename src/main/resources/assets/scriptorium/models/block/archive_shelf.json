@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/chiseled_bookshelf",
+  "textures": {
+    "side": "scriptorium:block/shelf_side",
+    "top": "scriptorium:block/shelf_top"
+  }
+}

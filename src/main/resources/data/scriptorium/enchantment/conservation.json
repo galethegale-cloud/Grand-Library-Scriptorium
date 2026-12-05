@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.scriptorium.conservation"
+  },
+  "supported_items": "#scriptorium:enchantable/bound_bookworm",
+  "weight": 4,
+  "max_level": 1,
+  "min_cost": {
+    "base": 5,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 35,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "any"
+  ],
+  "effects": {}
+}

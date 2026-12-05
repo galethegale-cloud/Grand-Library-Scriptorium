@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "scriptorium:haste",
+    "scriptorium:burden",
+    "scriptorium:discernment",
+    "scriptorium:recall",
+    "scriptorium:conservation",
+    "scriptorium:acquisition",
+    "scriptorium:diligence",
+    "scriptorium:multitasking",
+    "scriptorium:scholarship",
+    "scriptorium:substitution",
+    "scriptorium:foresight"
+  ]
+}

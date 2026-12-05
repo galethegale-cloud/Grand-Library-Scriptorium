@@ -1,0 +1,6 @@
+{
+  "type": "scriptorium:lost_library_tree",
+  "biomes": "#scriptorium:has_structure/lost_library_tree",
+  "step": "surface_structures",
+  "spawn_overrides": {}
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/sentinel_lectern",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "scriptorium:block/sentinel_lectern",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/sentinel_lectern",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/sentinel_lectern",
+      "y": 270
+    }
+  }
+}

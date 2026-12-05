@@ -1,0 +1,14 @@
+allprojects {
+    afterEvaluate {
+        def fixture = rootProject.file('../guide/performance')
+        if (!new File(fixture, 'LibraryTickStudy.java').isFile()) {
+            fixture = rootProject.file('guide/performance')
+        }
+        sourceSets.gameTest.java.setSrcDirs([fixture])
+        sourceSets.gameTest.java.destinationDirectory.set(layout.buildDirectory.dir('classes/libraryBenchmark'))
+        neoForge.runs.gameTestServer {
+            gameDirectory = rootProject.file('run/library-benchmark')
+            jvmArguments.addAll('-Xms512m', '-Xmx2304m')
+        }
+    }
+}

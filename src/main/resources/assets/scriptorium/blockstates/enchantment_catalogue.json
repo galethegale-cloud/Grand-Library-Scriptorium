@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "scriptorium:block/enchantment_catalogue"
+    },
+    "facing=east": {
+      "model": "scriptorium:block/enchantment_catalogue",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "scriptorium:block/enchantment_catalogue",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "scriptorium:block/enchantment_catalogue",
+      "y": 270
+    }
+  }
+}
